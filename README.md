@@ -1,41 +1,297 @@
-<h1 align="center">Hi, I'm Viren Prajapati 👋</h1>
-<h3 align="center">Full-Stack Developer | MERN • FastAPI • React • AI Apps</h3>
+<div align="center">
 
-<p align="center">
-Final-year IT student at GCET, building scalable web apps and AI-powered tools.<br>
-Open to SDE / Full-Stack internships.
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Viren%20Prajapati&fontSize=52&fontColor=fff&animation=twinkling&fontAlignY=36&desc=Full%20Stack%20Developer%20%E2%80%A2%20MERN%20%7C%20FastAPI%20%7C%20AI%20Applications&descAlignY=58&descColor=cdd6f4&descSize=16"/>
 
-<p align="center">
-  <a href="https://linkedin.com/in/viren-prajapati-790636317"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:viren3471@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</p>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=89B4FA&center=true&vCenter=true&width=680&lines=Full+Stack+Developer+%7C+MERN+%26+FastAPI;React+%7C+TypeScript+%7C+Node.js+%7C+Python;Building+AI-powered+web+apps+%F0%9F%A4%96;Open+to+SDE+%2F+Full-Stack+Internships+%F0%9F%9A%80" alt="Typing SVG"/>
+</a>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/viren-prajapati-790636317/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+&nbsp;
+<a href="mailto:viren3471@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+&nbsp;
+<!-- TODO: upload your resume to Google Drive, set sharing to "Anyone with the link", paste link below -->
+<a href="PASTE_YOUR_RESUME_LINK_HERE">
+  <img src="https://img.shields.io/badge/Resume-View%20%2F%20Download-559955?style=for-the-badge&logo=googledrive&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+```yaml
+name: Viren Prajapati
+role: Full Stack Developer (MERN | FastAPI)
+education: B.Tech Information Technology @ G H Patel College of Engineering & Technology (2023 – 2027)
+cgpa: 7.98
+
+experience:
+  - Software Intern @ BrainyBeam Technologies (May 2026 – Jun 2026)
+
+strengths:
+  - Full-Stack Web Development (MERN, TypeScript)
+  - REST API Design · JWT Authentication · Role-Based Access Control
+  - AI Applications (RAG, Gemini API, NLP)
+  - Data Structures & Algorithms · OOP · Operating Systems · Networks
+
+certifications:
+  - AI Tools Workshop — Be10x (Feb 2026)
+
+currently:
+  - Re-engineering my projects with tests, Docker and CI/CD
+  - Practising DSA in C++
+  - Looking for SDE / Full-Stack internship opportunities
+```
+
+---
+
+## 💼 Experience
+
+<div align="center">
+<table width="80%">
+  <tr>
+    <td align="left">
+      <strong>Software Intern</strong> &nbsp;·&nbsp; BrainyBeam Technologies Pvt. Ltd.<br/>
+      <sub>Ahmedabad, Gujarat &nbsp;|&nbsp; May 2026 – Jun 2026</sub><br/><br/>
+      <!-- TODO: replace these 3 lines with what you actually did -->
+      • Developed [feature/module] using [technology] as part of a team<br/>
+      • Built [APIs / UI components] and tested them with [tool]<br/>
+      • Collaborated using Git and followed team code-review practices
+    </td>
+  </tr>
+</table>
+</div>
+
+---
 
 ## 🛠️ Tech Stack
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+### 〈 Languages 〉
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript"/><br/><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript"/><br/><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python"/><br/><sub><b>Python</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++"/><br/><sub><b>C++</b></sub></td>
+  </tr>
+</table>
+</div>
+
+### 〈 Frontend 〉
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React"/><br/><sub><b>React</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vite" width="48" height="48" alt="Vite"/><br/><sub><b>Vite</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS"/><br/><sub><b>Tailwind</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48" alt="Bootstrap"/><br/><sub><b>Bootstrap</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5"/><br/><sub><b>HTML5</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS3"/><br/><sub><b>CSS3</b></sub></td>
+  </tr>
+</table>
+</div>
+
+### 〈 Backend 〉
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js"/><br/><sub><b>Node.js</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="Express.js"/><br/><sub><b>Express.js</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=fastapi" width="48" height="48" alt="FastAPI"/><br/><sub><b>FastAPI</b></sub></td>
+  </tr>
+</table>
+</div>
+
+### 〈 Databases 〉
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB"/><br/><sub><b>MongoDB</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL"/><br/><sub><b>PostgreSQL</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL"/><br/><sub><b>MySQL</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=sqlite" width="48" height="48" alt="SQLite"/><br/><sub><b>SQLite</b></sub></td>
+  </tr>
+</table>
+</div>
+
+### 〈 Tools & Cloud 〉
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git"/><br/><sub><b>Git</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub"/><br/><sub><b>GitHub</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman"/><br/><sub><b>Postman</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="Vercel"/><br/><sub><b>Vercel</b></sub></td>
+  </tr>
+</table>
+</div>
+
+---
 
 ## 🚀 Featured Projects
-| Project | What it does | Stack |
-|---|---|---|
-| [SmartShop](link) | Cloud POS & inventory with RBAC and credit ledger | MERN, TypeScript |
-| [AI Resume Analyzer](link) | ATS scoring and skill-gap feedback | FastAPI, React |
-| [RAG Teaching Assistant](link) | Answers from PDFs with Gemini | FastAPI, Gemini, React |
-| [Smart Ride Aggregator](link) | Compares cab fares via Google Maps | MERN |
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=viren3471&show_icons=true&theme=tokyonight" height="150">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=viren3471&layout=compact&theme=tokyonight" height="150">
-</p>
+### 🛒 SmartShop &nbsp;·&nbsp; Cloud POS & Inventory System
 
-## 🎯 Currently
-- Re-engineering my projects with tests, Docker and CI/CD
-- Practising DSA on LeetCode
+<div align="center">
+
+<!-- TODO: paste your real links, or delete a badge if you don't have it -->
+<a href="PASTE_LIVE_DEMO_LINK" target="_blank">
+  <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Site-89B4FA?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo">
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/viren3471/PASTE_REPO_NAME" target="_blank">
+  <img src="https://img.shields.io/badge/Source%20Code-GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="Source Code">
+</a>
+
+</div>
+
+> Full-stack POS and inventory system with a real-time dashboard for daily sales, revenue and net profit. Includes Role-Based Access Control (JWT) and a digital credit ledger (Udhaar) for customer debt and supplier tracking.
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=react" width="40" height="40"/><br/><sub>React</sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=ts" width="40" height="40"/><br/><sub>TypeScript</sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=nodejs" width="40" height="40"/><br/><sub>Node.js</sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=express" width="40" height="40"/><br/><sub>Express</sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=mongodb" width="40" height="40"/><br/><sub>MongoDB</sub></td>
+  </tr>
+</table>
+</div>
+
+<br/>
+
+### 📄 AI-Powered Resume Analyzer &nbsp;·&nbsp; ATS Score & Skill-Gap Tool
+
+<div align="center">
+
+<a href="PASTE_LIVE_DEMO_LINK" target="_blank">
+  <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Site-89B4FA?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo">
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/viren3471/job-resume-app" target="_blank">
+  <img src="https://img.shields.io/badge/Source%20Code-GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="Source Code">
+</a>
+
+</div>
+
+> Parses PDF resumes and scores them against a job description using Python NLP and keyword extraction. Highlights missing skills and gives tailored feedback through a React + Tailwind frontend connected to a FastAPI backend.
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=fastapi" width="40" height="40"/><br/><sub>FastAPI</sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=py" width="40" height="40"/><br/><sub>Python</sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=react" width="40" height="40"/><br/><sub>React</sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=tailwind" width="40" height="40"/><br/><sub>Tailwind</sub></td>
+  </tr>
+</table>
+</div>
+
+<br/>
+
+### 🧠 RAG-Based AI Teaching Assistant
+
+<div align="center">
+
+<a href="https://github.com/viren3471/PASTE_REPO_NAME" target="_blank">
+  <img src="https://img.shields.io/badge/Source%20Code-GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="Source Code">
+</a>
+
+</div>
+
+> Retrieval-Augmented Generation system that parses academic PDFs and grounds the AI's answers in the uploaded material. Uses the Google Gemini API with conversational memory for multi-turn follow-up questions, plus a React chat interface.
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=py" width="40" height="40"/><br/><sub>Python</sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=fastapi" width="40" height="40"/><br/><sub>FastAPI</sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=react" width="40" height="40"/><br/><sub>React</sub></td>
+  </tr>
+</table>
+</div>
+
+<br/>
+
+### 🚕 Smart Ride Aggregator &nbsp;·&nbsp; Cab Fare Comparison
+
+<div align="center">
+
+<a href="https://github.com/viren3471/PASTE_REPO_NAME" target="_blank">
+  <img src="https://img.shields.io/badge/Source%20Code-GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="Source Code">
+</a>
+
+</div>
+
+> Compares cab fares across services using the Google Maps API for distance and route estimates. Includes a fare-calculation engine, an automated coupon system to find the lowest ride cost, and secure REST APIs using bcrypt and JWT.
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=react" width="40" height="40"/><br/><sub>React</sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=nodejs" width="40" height="40"/><br/><sub>Node.js</sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=express" width="40" height="40"/><br/><sub>Express</sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=mongodb" width="40" height="40"/><br/><sub>MongoDB</sub></td>
+  </tr>
+</table>
+</div>
+
+---
+
+## 🎖️ Education & Certifications
+
+<div align="center">
+<table width="80%">
+  <tr>
+    <td align="center"><strong></strong></td>
+    <td align="center"><strong>Title</strong></td>
+    <td align="center"><strong>Organization</strong></td>
+    <td align="center"><strong>Period</strong></td>
+  </tr>
+  <tr>
+    <td align="center">🎓</td>
+    <td align="left">B.Tech, Information Technology</td>
+    <td align="left">G H Patel College of Engineering & Technology</td>
+    <td align="left">2023 – 2027</td>
+  </tr>
+  <tr>
+    <td align="center">💼</td>
+    <td align="left">Software Intern</td>
+    <td align="left">BrainyBeam Technologies Pvt. Ltd.</td>
+    <td align="left">May 2026 – Jun 2026</td>
+  </tr>
+  <tr>
+    <td align="center">☁️</td>
+    <td align="left">AI Tools Workshop</td>
+    <td align="left">Be10x</td>
+    <td align="left">Feb 2026</td>
+  </tr>
+</table>
+</div>
+
+---
+
+<div align="center">
+
+<em>📬 &nbsp; viren3471@gmail.com &nbsp;·&nbsp; Always building something new.</em>
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling"/>
+
+</div>
