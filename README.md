@@ -16,8 +16,7 @@
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 &nbsp;
-<!-- TODO: upload your resume to Google Drive, set sharing to "Anyone with the link", paste link below -->
-<a href="PASTE_YOUR_RESUME_LINK_HERE">
+<a href="https://drive.google.com/file/d/1MqxMI5d_q9RSSO5jARZfVpWC5rDja4Gm/view?usp=sharing">
   <img src="https://img.shields.io/badge/Resume-View%20%2F%20Download-559955?style=for-the-badge&logo=googledrive&logoColor=white"/>
 </a>
 
@@ -61,8 +60,7 @@ currently:
     <td align="left">
       <strong>Software Intern</strong> &nbsp;·&nbsp; BrainyBeam Technologies Pvt. Ltd.<br/>
       <sub>Ahmedabad, Gujarat &nbsp;|&nbsp; May 2026 – Jun 2026</sub><br/><br/>
-      <!-- TODO: replace these 3 lines with what you actually did -->
-      • Developed [feature/module] using [technology] as part of a team<br/>
+            • Developed [feature/module] using [technology] as part of a team<br/>
       • Built [APIs / UI components] and tested them with [tool]<br/>
       • Collaborated using Git and followed team code-review practices
     </td>
@@ -148,12 +146,11 @@ currently:
 
 <div align="center">
 
-<!-- TODO: paste your real links, or delete a badge if you don't have it -->
-<a href="PASTE_LIVE_DEMO_LINK" target="_blank">
+<a href="https://smartshop-7ci6.onrender.com/login" target="_blank">
   <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Site-89B4FA?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo">
 </a>
 &nbsp;&nbsp;
-<a href="https://github.com/viren3471/PASTE_REPO_NAME" target="_blank">
+<a href="https://github.com/viren3471/Smart-inventory-system" target="_blank">
   <img src="https://img.shields.io/badge/Source%20Code-GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="Source Code">
 </a>
 
@@ -179,7 +176,7 @@ currently:
 
 <div align="center">
 
-<a href="PASTE_LIVE_DEMO_LINK" target="_blank">
+<a href="https://resume-project-fbmtk4an0-viru-s-projects.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Site-89B4FA?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo">
 </a>
 &nbsp;&nbsp;
@@ -208,7 +205,7 @@ currently:
 
 <div align="center">
 
-<a href="https://github.com/viren3471/PASTE_REPO_NAME" target="_blank">
+<a href="https://github.com/viren3471/RAG-based-AI-Teaching-Assistant" target="_blank">
   <img src="https://img.shields.io/badge/Source%20Code-GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="Source Code">
 </a>
 
@@ -232,7 +229,7 @@ currently:
 
 <div align="center">
 
-<a href="https://github.com/viren3471/PASTE_REPO_NAME" target="_blank">
+<a href="https://github.com/viren3471/smart-ride-aggregator" target="_blank">
   <img src="https://img.shields.io/badge/Source%20Code-GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="Source Code">
 </a>
 
@@ -247,6 +244,28 @@ currently:
     <td align="center" width="80"><img src="https://skillicons.dev/icons?i=nodejs" width="40" height="40"/><br/><sub>Node.js</sub></td>
     <td align="center" width="80"><img src="https://skillicons.dev/icons?i=express" width="40" height="40"/><br/><sub>Express</sub></td>
     <td align="center" width="80"><img src="https://skillicons.dev/icons?i=mongodb" width="40" height="40"/><br/><sub>MongoDB</sub></td>
+  </tr>
+</table>
+</div>
+
+---
+
+### 📚 Additional Projects
+
+<div align="center">
+<table width="80%">
+  <tr>
+    <td align="center"><strong>Project</strong></td>
+    <td align="center"><strong>Description</strong></td>
+    <td align="center"><strong>Stack</strong></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/viren3471/local-business-extractor-api"><strong>Local Business Extractor API</strong></a></td>
+    <td align="left">API that extracts local business data</td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=py" width="30" height="30" title="Python"/>&nbsp;
+      <img src="https://skillicons.dev/icons?i=fastapi" width="30" height="30" title="FastAPI"/>
+    </td>
   </tr>
 </table>
 </div>
